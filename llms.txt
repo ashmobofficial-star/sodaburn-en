@@ -1,0 +1,29 @@
+# SodaBurn Independent Guide
+
+> Independent, affiliate-funded information site about SodaBurn, a liquid dietary supplement for metabolic support. Not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- Liquid drops; 1 ml (one dropperful) daily; 30 servings per 1 fl oz bottle.
+- No allergen statement on the label; contains green tea and guarana.
+- Ordered online from the brand's page, paid through BuyGoods.
+- Refund within 60 days of purchase; all bottles returned; buyer pays postage.
+- No published trial has tested the finished SodaBurn drops, as far as we can tell.
+- Label lines (per serving): Chromium (as Chromium Picolinate) 7 mcg (20% DV); Metabolic botanicals: African Mango Seed Extract, Green Tea Leaf Extract, Guarana Seed Extract, Forskohlii Root Extract, Cayenne Pepper Fruit Extract Part of 15.47 mg proprietary blend; Root extracts: Maca, Eleuthero, Astragalus Membranaceus, Ginseng (Panax ginseng) Part of 15.47 mg proprietary blend; Other botanicals: Grape Seed Extract, Grapefruit Seed, Gymnema Sylvestre Leaf Extract, Monoammonium Glycyrrhizinate Part of 15.47 mg proprietary blend; Amino acids: L-Glutamine, L-Tyrosine, L-Arginine, Beta Alanine, L-Tryptophan, L-Carnitine HCl, GABA Part of 15.47 mg proprietary blend; Raspberry Ketones Part of 15.47 mg proprietary blend
+- Prices per order page: 2 Bottles $79/bottle, total $158 ($9.99 shipping), 6 Bottles $49/bottle, total $294 (Free US shipping + 6 bonuses), 3 Bottles $69/bottle, total $207 (Free US shipping + 6 bonuses)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://sodaburn-en.vercel.app/): overview and product information
+- [Benefits](https://sodaburn-en.vercel.app/#benefits)
+- [How It Works](https://sodaburn-en.vercel.app/#how-it-works)
+- [Ingredients](https://sodaburn-en.vercel.app/#ingredients)
+- [Pricing](https://sodaburn-en.vercel.app/#pricing)
+- [FAQ](https://sodaburn-en.vercel.app/#faqs)
+- [Sources](https://sodaburn-en.vercel.app/#sources): educational resources
+- [Privacy Policy](https://sodaburn-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://sodaburn-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://sodaburn-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://sodaburn-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://sodaburn-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://sodaburn-en.vercel.app/refund-policy/)
